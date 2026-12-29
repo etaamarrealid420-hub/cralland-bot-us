@@ -1,0 +1,6 @@
+requests
+colorama
+psutil
+flask
+aiohttp
+protobuf
